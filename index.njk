@@ -4,8 +4,13 @@ title: Home
 ---
 
 <div class="landing">
+  <header class="site-header">
+    <img class="header-mama" src="/images/mama/mama-shocked.png" alt="">
+    <a href="/" class="tagline">Made with love...and some other shit</a>
+  </header>
+
   <div class="landing-hero">
-    <div class="tagline landing-tagline">Made with love...and some other shit</div>
+    <img class="hero-mama" src="/images/mama/mama-jump.png" alt="Cooking Mama">
     <p class="landing-subtitle">Herbert family approved - straight from our kitchen to yours</p>
   </div>
 
@@ -14,10 +19,11 @@ title: Home
     <h2 class="landing-section-title">Family Favorites</h2>
     <div class="featured-grid">
       {%- for recipe in collections.featured -%}
-      <a href="{{ recipe.url }}" class="featured-card" style="--card-accent: var(--accent-{{ ['pink','blue','purple'][recipe.data.recipeTags[0] | tagColorIndex] }})">
-        {% if recipe.data.emoji %}<span class="featured-emoji">{{ recipe.data.emoji }}</span>{% endif %}
+      <a href="{{ recipe.url }}" class="featured-card">
+        <img class="featured-mama" src="/images/mama/mama-shocked.png" alt="">
+        <span class="featured-emoji">{% if recipe.data.emoji %}{{ recipe.data.emoji }}{% endif %}</span>
+        <div class="afr lobster">A recipe for:</div>
         <div class="featured-name">{{ recipe.data.name }}</div>
-        {% if recipe.data.subtitle %}<div class="featured-subtitle">{{ recipe.data.subtitle }}</div>{% endif %}
         <div class="featured-tags">
           {%- for tag in recipe.data.recipeTags -%}
           <span class="tag" data-color="{{ tag | tagColorIndex }}">{{ tag }}</span>

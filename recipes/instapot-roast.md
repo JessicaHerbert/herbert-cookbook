@@ -8,30 +8,28 @@ recipeTags:
 
 ## Ingredients
 
-- 🥩 3 lb chuck roast
-- 🧈 2 tbs butter
-- 🥩 32 oz beef broth
-- 🍅 1 cup crushed tomatoes
-- 🧅 1 packet onion soup mix
-- 🧂 1 packet au jus seasoning/gravy mix
-- 🫙 2 tsp Worcestershire sauce
-- 🌿 1 tsp parsley dried
-- ✨ 2 lb red potatoes
-- ✨ 2 cups baby carrots
-- 🥄 cornstarch for a thickening slurry
+- 🥩 3 to 4 lb beef chuck roast
+- 🧂 Salt and black pepper for seasoning
+- 🫙 2 tbsp olive oil
+- 🧅 1 large yellow onion, cut into wedges
+- 🧄 4 to 6 cloves garlic, minced
+- 🍲 2 cups beef broth
+- 🫙 1 to 2 tbsp Worcestershire sauce
+- 🍖 1 packet au jus mix
+- 🍖 1 packet brown gravy mix
+- 🧅 1 packet dry onion soup mix
+- 🥔 1.5 to 2 lb yellow potatoes, quartered
+- 🥕 2 cups baby carrots
+- 🥄 2 tbsp cornstarch mixed with 2 tbsp cold water
 
 ## Directions
 
-1. Season all sides of the roast with salt and pepper, if desired.
-2. Brown all sides of the roast
-3. Remove the browned roast and set aside.
-4. Pour the broth into the pot and scrape the bottom until it is clean.
-5. Add the crushed tomatoes, onion mix, au jus mix, Worcestershire sauce and parsley to the pot. Add the roast back into the pot.
-6. Cook on Manual HIGH for 100 minutes with a 15 minute NPR before manually releasing the pressure.
-7. While the Instant Pot is naturally releasing it's pressure, wash and prep the veggies. I like to cut the potatoes in half, and then cut each half into four pieces. Place in your steamer basket.
-8. After the roast is finished, carefully remove the roast and place on a plate, cover with foil and rest.
-9. Place the steamer basket into the Instant Pot and cook on Manual HIGH for 4 minutes, quick release the pressure.
-10. Remove the veggies. Turn the Instant Pot onto Saute.
-11. Thicken the gravy with a corn starch slurry until it has reached your desired thickness.
-12. Roughly break up the meat, serve alongside the veggies with gravy drizzled on top.
-
+1. Pat the roast dry with paper towels and season all sides generously with salt and pepper.
+2. Set the Instant Pot to Saute and add the oil. When it is hot, brown the roast for 3 to 4 minutes per side, then remove it to a plate. A well-browned crust is what gives the gravy its flavor, so do not skip this step.
+3. Add the onion wedges and garlic to the pot and saute for about 2 minutes, scraping up the browned bits from the bottom. The onions are ready when they are softened and translucent with some browning on the edges, and the garlic smells fragrant.
+4. Pour in the beef broth and Worcestershire sauce, then whisk in the au jus, brown gravy, and onion soup packets until they are mostly dissolved.
+5. Return the roast and any collected juices to the pot. Lock the lid, set the valve to Sealing, and pressure cook on High for 60 minutes for a 3 lb roast (add 10 minutes for each extra pound). Let the pressure release naturally for 10 to 15 minutes, then turn the valve to quick release the remaining steam.
+6. Add the potatoes and carrots around the roast, pushing them down into the liquid as much as you can. Lock the lid again and pressure cook on High for 4 to 5 minutes, then quick release.
+7. Remove the roast and vegetables to a platter and cover loosely with foil. Turn the pot back to Saute and let the liquid come to a simmer.
+8. Whisk in the cornstarch slurry a little at a time and simmer for a minute until the gravy is as thick as you like. If it gets too thick, thin it with a splash of water or broth.
+9. Slice or break up the roast (it will be falling apart by now) and serve the meat and vegetables with gravy poured over everything.

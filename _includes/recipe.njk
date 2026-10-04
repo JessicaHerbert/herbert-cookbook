@@ -5,36 +5,47 @@ layout: base.njk
 <div class="recipe-page">
   <a href="/recipes/" class="back-link">&larr; back to all recipes</a>
 
-  <h1 class="recipe-title">{{ content | firstEmoji }} {{ name }}</h1>
+  <article class="recipe-card">
+    <div class="card-head">
+      <img class="mama" src="/images/mama/mama-shocked.png" alt="">
+      <div class="head-text">
+        <h1 class="lobster tagline-big">Made with love&hellip;and some other shit</h1>
+        <div class="afr-row">
+          <span class="afr lobster">A recipe for:</span>
+          <span class="rname">{{ content | firstEmoji }} {{ name }}</span>
+        </div>
+        <div class="rmeta">
+          {%- for tag in recipeTags -%}
+          <span>{{ tag }}</span><span class="sep">&bull;</span>
+          {%- endfor -%}
+          {% if serves %}<span>Serves {{ serves }}</span><span class="sep">&bull;</span>{% endif %}
+          <button class="share-link" onclick="shareRecipe()">share</button>
+        </div>
+      </div>
+    </div>
 
-  <div class="recipe-tags" style="display:flex;gap:5px;margin-bottom:8px;">
-    {%- for tag in recipeTags -%}
-    <span class="tag" data-color="{{ tag | tagColorIndex }}">{{ tag }}</span>
-    {%- endfor -%}
-  </div>
+    {{ content | safe }}
 
-  <div class="recipe-meta">
-    {% if serves %}Serves {{ serves }} &bull; {% endif %}
-    <button class="share-link" onclick="shareRecipe()">share &#x1F517;</button>
-  </div>
+    <div class="print-row">
+      <button class="print-btn" onclick="window.print()">print 4x6 card</button>
+    </div>
 
-  {{ content | safe }}
+    {% if notes %}
+    <div class="recipe-notes">
+      <span class="notes-label">&#x1F4A1; Notes:</span> {{ notes }}
+    </div>
+    {% endif %}
 
-  {% if notes %}
-  <div class="recipe-notes">
-    <span class="notes-label">&#x1F4A1; Notes:</span> {{ notes }}
-  </div>
-  {% endif %}
+    {% if source %}
+    <div class="recipe-source">
+      &#x1F517; <a href="{{ source }}" target="_blank" rel="noopener">Original recipe</a>
+    </div>
+    {% endif %}
 
-  {% if source %}
-  <div class="recipe-source">
-    &#x1F517; <a href="{{ source }}" target="_blank" rel="noopener">Original recipe</a>
-  </div>
-  {% endif %}
-
-  {% if photo %}
-  <img class="recipe-photo" src="/images/{{ photo }}" alt="{{ name }}" loading="lazy">
-  {% endif %}
+    {% if photo %}
+    <img class="recipe-photo" src="/images/{{ photo }}" alt="{{ name }}" loading="lazy">
+    {% endif %}
+  </article>
 </div>
 
 <div class="share-toast" id="shareToast">Link copied!</div>
