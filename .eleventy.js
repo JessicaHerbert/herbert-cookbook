@@ -50,11 +50,11 @@ module.exports = function(eleventyConfig) {
 
     // Split content on h2 tags and wrap each section
     content = content.replace(
-      /<h2>Ingredients<\/h2>([\s\S]*?)(?=<h2>|<div class="recipe-notes"|<div class="recipe-source"|<img class="recipe-photo"|<\/div>\s*<div class="share-toast")/,
+      /<h2>Ingredients<\/h2>([\s\S]*?)(?=<h2>|<div class="recipe-notes"|<div class="recipe-source"|<img class="recipe-photo"|<div class="print-row"|<\/div>\s*<div class="share-toast")/,
       '<div class="recipe-section"><h2 class="ingredients-heading">Ingredients</h2>$1</div>'
     );
     content = content.replace(
-      /<h2>Directions<\/h2>([\s\S]*?)(?=<div class="recipe-notes"|<div class="recipe-source"|<img class="recipe-photo"|<\/div>\s*<div class="share-toast")/,
+      /<h2>Directions<\/h2>([\s\S]*?)(?=<div class="recipe-notes"|<div class="recipe-source"|<img class="recipe-photo"|<div class="print-row"|<\/div>\s*<div class="share-toast")/,
       '<div class="recipe-section"><h2 class="directions-heading">Directions</h2>$1</div>'
     );
 

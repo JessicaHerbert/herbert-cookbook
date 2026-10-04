@@ -341,7 +341,8 @@ body {
 
 .rmeta .sep { margin: 0 7px; }
 
-.rmeta .share-link {
+.rmeta .share-link,
+.rmeta .print-link {
   color: var(--ink);
   cursor: pointer;
   border: none;
@@ -426,22 +427,6 @@ body {
   border: 1.5px solid var(--line);
 }
 
-/* print button */
-.print-row { text-align: center; margin-top: 16px; }
-
-.print-btn {
-  background: var(--line);
-  color: #fff;
-  font-family: 'Courier Prime', monospace;
-  font-weight: 700;
-  font-size: 13px;
-  padding: 10px 24px;
-  border: none;
-  cursor: pointer;
-}
-
-.print-btn:hover { box-shadow: 3px 3px 0 rgba(26, 26, 26, 0.35); }
-
 /* share toast */
 .share-toast {
   position: fixed;
@@ -468,10 +453,10 @@ body {
 
 /* === Print: 4x6 landscape recipe card === */
 @media print {
-  @page { size: 6in 4in landscape; margin: 0.14in; }
+  @page { size: 6in 4in landscape; margin: 0.12in; }
 
   body { background: #fff; }
-  .site-header, .back-link, .print-row { display: none; }
+  .site-header, .back-link, .rmeta { display: none; }
 
   .recipe-page { max-width: none; padding: 0; }
 
@@ -482,6 +467,7 @@ body {
     height: 100%;
     display: grid;
     grid-template-columns: 1fr 1.3fr;
+    grid-template-rows: auto 1fr;
     gap: 8px;
   }
 
@@ -498,9 +484,9 @@ body {
 
   .recipe-section {
     border: 1.2px solid var(--line);
-    padding: 5px 7px;
-    font-size: 6.9px;
-    line-height: 1.45;
+    padding: 7px 9px;
+    font-size: 8.4px;
+    line-height: 1.5;
     margin: 0;
   }
 
@@ -510,7 +496,7 @@ body {
     text-underline-offset: 2px;
   }
 
-  .ingredients-list, .directions-list { font-size: 6.9px; line-height: 1.45; }
+  .ingredients-list, .directions-list { font-size: 8.4px; line-height: 1.5; }
   .directions-list { padding-left: 12px; }
   .ingredients-list li { padding-left: 9px; }
 
